@@ -82,6 +82,11 @@ Looked up on 2026-12-20:
 - **Names:** the extension is called GMHealth, not after either store. "Apple Health", "HealthKit" and "Health Connect" are used only to say what it works with, and it contains none of
   their logos or badges, which have rules of their own. Apple asks apps to write "Apple Health", not "HealthKit", in texts for players.
 
+## Support
+
+GMHealth is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free, also in games you sell, with this line in your credits: **Uses GMHealth by Kaguva Games**. See [LICENSE](LICENSE) and
