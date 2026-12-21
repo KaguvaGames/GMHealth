@@ -1,0 +1,60 @@
+{
+  "$GMExtensionConfigSet": "GMExtensionConfigSet",
+  "configurables": {
+    "171a82a8-490d-5502-b24f-eaf4fbbee9ab": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "c6ce0780-58c2-534d-a353-816a28cbe8ab": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "e71f1fe6-7f9a-5a6f-aae3-4d3279af153b": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "b6793a36-3bc6-5e16-8f6b-21ab3fb76e5e": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "556edcc8-7c79-572e-a732-24667772077f": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "c2bcf84e-d15b-56cb-9833-f542d0e0787b": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "f5f33e74-daf6-5e3e-af4a-1428f14359c1": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "baf0aa6c-740d-5704-b2ba-c4003705d63b": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "285d1fed-e79b-5367-87ba-3842e2774386": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "6422c3c3-9429-51bd-b998-20338e015397": {
+      "Default": {
+        "value": "True"
+      }
+    },
+    "a01d09de-02a6-5ff5-b353-bd1435632155": {
+      "Default": {
+        "value": "True"
+      }
+    }
+  }
+}

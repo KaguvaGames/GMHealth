@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMHealth_pretend",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMHealth_pretend",
+  "parent":{"name":"GMHealth","path":"folders/GMHealth.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

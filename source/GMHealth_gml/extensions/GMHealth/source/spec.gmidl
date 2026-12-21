@@ -1,0 +1,51 @@
+[gml_api]
+module GMHealth;
+
+// The thin native layer of GMHealth: Apple's HealthKit and CMPedometer on iOS / iPadOS 15+, Health Connect and the step
+// counter on Android. Desktops and browsers have none: the GML script answers there.
+// These functions are private. Games call the public ones (health_*) in the script GMHealth_functions, which checks every
+// argument, keeps the list of open requests and calls every callback exactly once.
+//
+// Requests and answers are JSON texts. Times are Unix seconds. Every callback is called exactly once with
+//   { "error": <HealthError>, "message": "...", "data": { ... } }      ("data" only when error is 0)
+// No health value is ever written to a log.
+
+// {"source": "healthkit"/"health_connect", "status": <HealthStatus>, "reason", "os_version", "simulator": bool,
+//  "hides_refusals": bool, "history": days or -1, "in_build": ["steps", ...], "write_in_build": bool, "pedometer_in_build": bool}
+[global, bind = typed_gml]
+function __health_native_info_json() : string;
+
+// {"kinds": [...], "write": bool, "ask": bool} -> {"read": {"steps": <HealthAccess>, ...}, "write": <HealthAccess>, "asked_now": bool}
+[global, bind = typed_gml]
+function __health_native_permission(request : string, callback : func) : unit;
+
+// {"kind", "from", "to", "per": 0 all / 1 hour / 2 day, "ignore_typed"} -> {"buckets": [{"from", "value", "lowest", "highest"}]}
+// "from" is already the start of an hour or day. Only buckets that hold something are sent.
+[global, bind = typed_gml]
+function __health_native_totals(request : string, callback : func) : unit;
+
+// {"kind", "from", "to", "limit", "ignore_typed", "newest"} -> {"samples": [...], "more": bool}
+[global, bind = typed_gml]
+function __health_native_samples(request : string, callback : func) : unit;
+
+// {"kinds": [...], "token": ""} -> {"token", "expired", "added": [samples with "kind"], "removed": [uid], "more"}
+[global, bind = typed_gml]
+function __health_native_changes(request : string, callback : func) : unit;
+
+// {"workout", "from", "to", "energy", "distance", "title"} -> {"uid", "saved_energy", "saved_distance"}
+[global, bind = typed_gml]
+function __health_native_workout_write(request : string, callback : func) : unit;
+
+[global, bind = typed_gml]
+function __health_native_workout_delete(uid : string, callback : func) : unit;
+
+// {"ask": bool, "day": start of today} -> {"steps", "distance", "floors_climbed", "since", "whole_day"}
+[global, bind = typed_gml]
+function __health_native_pedometer(request : string, callback : func) : unit;
+
+[global, bind = typed_gml]
+function __health_native_open_settings() : bool;
+
+// Answers that arrive after this are dropped.
+[global, finish_fn, bind = typed_gml]
+function __health_native_shutdown() : unit;

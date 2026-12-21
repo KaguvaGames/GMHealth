@@ -1,0 +1,8 @@
+# build trees and scratch
+**/source/out/
+_work/
+output/
+.DS_Store
+__pycache__/
+**/.gradle/
+tools/test_seed/android/**/build/

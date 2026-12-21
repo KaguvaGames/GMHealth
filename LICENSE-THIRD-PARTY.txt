@@ -1,0 +1,25 @@
+GMHealth: software of others
+============================
+
+1. Health Connect client library (androidx.health.connect:connect-client 1.1.0), The Android Open Source Project
+   Apache License 2.0. NOT in this repository: Gradle downloads it from Google's Maven repository when you build for Android, and
+   it becomes part of your game. https://developer.android.com/jetpack/androidx/releases/health-connect
+
+2. Kotlin's standard library and kotlinx.coroutines 1.10.2 (org.jetbrains.kotlinx:kotlinx-coroutines-android), JetBrains
+   Apache License 2.0. NOT in this repository: downloaded by Gradle from Maven Central, part of your Android game.
+   https://github.com/Kotlin/kotlinx.coroutines
+
+   The Apache License 2.0 asks you to pass on its text (https://www.apache.org/licenses/LICENSE-2.0.txt) with your game, for
+   example on the credits screen or in an "open source licences" page.
+
+3. HealthKit, CoreMotion (iOS)
+   Parts of Apple's operating system; NOT in this repository. The extension links to them. Apple's Developer Program License
+   Agreement has its own rules for HealthKit: read them before you publish.
+
+4. ExtensionCore and the generated code (extgen, YoYo Games)
+   The scripts and Objective-C / Kotlin / Java files that YoYo Games' GM-ExtensionGenerator writes (code_gen, ExtensionCore). See
+   the licence of extgen at github.com/YoYoGames.
+
+"Apple", "Apple Health", "Apple Watch", "HealthKit", "iPhone", "iPad" and "App Store" are trademarks of Apple Inc. "Google Play",
+"Android" and "Health Connect" are trademarks of Google LLC. They are used only to say what this extension works with. Neither Apple
+nor Google made or endorses GMHealth. It contains no logos or icons of theirs.

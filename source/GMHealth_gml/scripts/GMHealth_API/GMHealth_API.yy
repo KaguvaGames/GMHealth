@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMHealth_API",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMHealth_API",
+  "parent":{"name":"GMHealth","path":"folders/GMHealth.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
