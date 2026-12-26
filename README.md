@@ -25,6 +25,19 @@ health_request_permission([HealthKind.Steps], false, function(_r)
 
 ![The demo: steps hatch an egg (made-up days)](docs/pictures/demo.png)
 
+## When to use it
+
+**A good choice for:**
+
+- Phone games that reward the day's steps, distance or workouts, read from Apple Health or Health Connect with the player's permission.
+- Building the whole game on a computer first: made-up days work on every platform, refusals and missing stores included.
+
+**Better with something else:**
+
+- Counting steps only while the game is open: GMSensors has a live step sensor and needs no health store.
+- Medical use of any kind: the numbers are estimates for play, not for finding, treating or watching over an illness.
+- A release with no time for testing: it has only run in the iOS simulator and the Android emulator, never on a real phone or watch.
+
 ## Read this first
 
 - **Never for ads.** Both stores forbid using health data for advertising, marketing or profiles, and selling or passing it on.
