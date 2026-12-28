@@ -25,8 +25,7 @@
 | iOS simulator | on the Mac: `bash tools/mac/ios_build.sh sim`, then `STORE=1 bash tools/mac/run_simulator.sh` |
 | Android | `tools/android/build_android.ps1` (see its parameters), the seed app with Gradle in `tools/test_seed/android`, then `bash tools/android/run_emulator.sh game.apk seed.apk out` |
 
-The Windows and HTML5 scripts run on a second PC reached as `ssh windowspc` (work folder `C:\gmhealth_test`); the HTML5 one also needs `tools/html5_check/build_html5.ps1` of our
-GameNetworkingSockets project next to this repository.
+The Windows and HTML5 scripts run on a second PC reached as `ssh windowspc` (work folder `C:\gmhealth_test`).
 
 **Only made-up data.** The seed apps refuse to run outside the simulator, and `run_emulator.sh` only takes `emulator-*` devices. Keep it so: nobody's own health data belongs in a test.
 

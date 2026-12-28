@@ -6,7 +6,7 @@ PS="powershell -NoProfile -ExecutionPolicy Bypass"
 rm -rf "$O"; mkdir -p "$O"
 ssh windowspc "(if exist $W rmdir /s /q $W) & mkdir $W\\src" >/dev/null 2>&1
 tar cf - -C "$ROOT/source" --exclude=out --exclude=third_party --exclude='*.zip' GMHealth_gml | ssh windowspc "cd /d $W\\src && tar xmf -" 2>/dev/null
-scp -q "$ROOT/tools/windows/gh_edge.ps1" "$ROOT/tools/windows/gh_serve.ps1" "$ROOT/../GameNetworkingSockets/tools/html5_check/build_html5.ps1" windowspc:C:/gmhealth_test/ 2>/dev/null
+scp -q "$ROOT/tools/windows/gh_edge.ps1" "$ROOT/tools/windows/gh_serve.ps1" "$ROOT/tools/web/build_html5.ps1" windowspc:C:/gmhealth_test/ 2>/dev/null
 ssh windowspc "$PS -File C:\\gmhealth_test\\build_html5.ps1 -Project $W\\src\\GMHealth_gml\\GMHealth.yyp -Out $W & mkdir $W\\site & cd /d $W\\site & tar xf ..\\out\\game.zip & dir /b" 2>/dev/null
 scp -q windowspc:C:/gmhealth_test/web/build.log "$O/" 2>/dev/null
 ssh windowspc "$PS -File C:\\gmhealth_test\\gh_serve.ps1 -Root $W\\site -Port $PORT" > "$O/serve.log" 2>/dev/null </dev/null &
