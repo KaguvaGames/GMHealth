@@ -157,7 +157,7 @@ d = {
     "$GMExtension": "", "%Name": N, "androidactivityinject": None, "androidclassname": N,
     "androidcodeinjection": android.replace("\n", "\r\n"), "androidinject": None, "androidmanifestinject": None,
     "androidPermissions": [], "androidProps": True,
-    "androidsourcedir": "", "author": "Kaguva Games", "classname": N, "copyToTargets": ALL,
+    "androidsourcedir": "", "author": "Kaguva", "classname": N, "copyToTargets": ALL,
     "description": "For use with Apple Health (HealthKit) and Health Connect: steps, distance, workouts and more for games that reward "
                    "moving. Not a medical product. Not made or endorsed by Apple or Google.",
     "exportToGame": True, "extensionVersion": "1.0.0",

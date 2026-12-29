@@ -9,7 +9,7 @@
   "androidPermissions": [],
   "androidProps": true,
   "androidsourcedir": "",
-  "author": "Kaguva Games",
+  "author": "Kaguva",
   "classname": "GMHealth",
   "copyToTargets": -1,
   "description": "For use with Apple Health (HealthKit) and Health Connect: steps, distance, workouts and more for games that reward moving. Not a medical product. Not made or endorsed by Apple or Google.",
